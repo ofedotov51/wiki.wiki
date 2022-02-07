@@ -3,6 +3,8 @@ When in Administrator mode, click on Workloads > Cron Jobs
 
 Make sure that you're in the proper Namespace/Project then click on Create Cron Jobs, and the following MANIFEST will be created:
 
+
+
 apiVersion: batch/v1beta1
 kind: CronJob
 metadata:
@@ -50,4 +52,7 @@ spec:
                 - name: SPRING_BATCH_PORT
                   value: '8801'
           restartPolicy: OnFailure
+
+
 Once you're in the Cron Jobs page, you can click on Events, this will allow you to see the history of all previous executed jobs.
+
